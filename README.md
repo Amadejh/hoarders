@@ -2,11 +2,11 @@
 
 A first-person cleaning sim. You run a one-person clean-out business in a small riverside town: clients text you on your phone, you drive your van to hoarder houses, bag the trash, haul out bulky items, find valuables and grow the business.
 
-**Status: in development.** The browser prototype is playable. The PC version in Unity is in phase 1 of 10.
+**Status: in development.** The browser prototype is playable. The PC version in Unity is in phase 1 of an 11-phase plan (phases 0–10).
 
 ## Play the prototype
 
-The browser prototype (Three.js) is a single file: [`play/index.html`](play/index.html). Download it and open it in a browser, or play it on GitHub Pages if it's enabled for this repo.
+**[Play it in the browser](https://amadejh.github.io/hoarders/play/)** (GitHub Pages). The browser prototype (Three.js) is a single file, [`play/index.html`](play/index.html), so you can also download it and open it locally.
 
 ## How it's built
 
