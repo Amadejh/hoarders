@@ -2,7 +2,7 @@
 
 A first-person cleaning sim. You run a one-person clean-out business in a small riverside town: clients text you on your phone, you drive your van to hoarder houses, bag the trash, haul out bulky items, find valuables and grow the business.
 
-**Status: in development.** The browser prototype is playable. The PC version in Unity is in phase 1 of an 11-phase plan (phases 0–10).
+> **Work in progress.** This game is still early in development and far from finished. The browser prototype is playable but rough, and the PC version in Unity is only in phase 1 of an 11-phase plan (phases 0–10).
 
 ## Play the prototype
 
